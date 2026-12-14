@@ -1,0 +1,156 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Sahil Patil — AI &amp; DS Student | Content Head, AISA</title>
+<meta name="claude:search" content="Personal portfolio of Sahil Patil, an AI and Data Science student at MET BKC Institute of Engineering, Nashik. Animated glassmorphism page with photo, projects like OceanVista Pro, Smart Traffic Management and Eco-Mess, plus GDG on Campus and AISA roles.">
+<style>
+:root{--bg:#07061a;--t:#eef0ff;--m:#a9aed4;--g:rgba(255,255,255,.07);--gb:rgba(255,255,255,.16);--a:#8b7bff;--b:#37d4ff;--c:#ff6bd6;--o:.55;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#eef0ff;--t:#16173a;--m:#55598a;--g:rgba(255,255,255,.55);--gb:rgba(255,255,255,.9);--o:.35}}
+:root[data-theme="light"]{--bg:#eef0ff;--t:#16173a;--m:#55598a;--g:rgba(255,255,255,.55);--gb:rgba(255,255,255,.9);--o:.35}
+:root[data-theme="dark"]{--bg:#07061a;--t:#eef0ff;--m:#a9aed4;--g:rgba(255,255,255,.07);--gb:rgba(255,255,255,.16);--o:.55}
+*{box-sizing:border-box;margin:0}
+html{scroll-behavior:smooth;scroll-padding-top:90px}
+body{background:var(--bg);color:var(--t);font:16px/1.65 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif;overflow-x:hidden}
+.orb{position:fixed;border-radius:50%;filter:blur(90px);opacity:var(--o);z-index:-1;animation:fl 18s ease-in-out infinite alternate}
+.o1{width:46vmax;height:46vmax;background:var(--a);top:-12vmax;left:-10vmax}
+.o2{width:38vmax;height:38vmax;background:var(--b);bottom:-10vmax;right:-8vmax;animation-delay:-6s}
+.o3{width:28vmax;height:28vmax;background:var(--c);top:40%;left:45%;animation-delay:-11s;opacity:calc(var(--o) * .6)}
+@keyframes fl{to{transform:translate(8vmax,6vmax) scale(1.2)}}
+#glow{position:fixed;width:340px;height:340px;margin:-170px 0 0 -170px;border-radius:50%;background:radial-gradient(circle,rgba(139,123,255,.28),transparent 65%);pointer-events:none;z-index:-1;transition:transform .15s}
+.glass{background:var(--g);border:1px solid var(--gb);backdrop-filter:blur(22px) saturate(160%);-webkit-backdrop-filter:blur(22px) saturate(160%);border-radius:24px;box-shadow:0 12px 40px rgba(0,0,0,.25),inset 0 1px 0 rgba(255,255,255,.18)}
+nav{position:fixed;top:calc(12px + env(safe-area-inset-top,0px));left:50%;transform:translateX(-50%);z-index:20;display:flex;gap:4px;padding:8px;border-radius:999px;max-width:94vw;overflow-x:auto}
+nav a,nav button{color:var(--m);text-decoration:none;padding:8px 14px;border-radius:999px;font-size:14px;transition:.3s;background:none;border:0;cursor:pointer;white-space:nowrap;font-family:inherit}
+nav a:hover,nav a.on,nav button:hover{color:var(--t);background:var(--gb)}
+section{max-width:1080px;margin:auto;padding:110px 22px 40px}
+h2{font-size:clamp(28px,4vw,40px);margin-bottom:28px}
+h2 span,.grad{background:linear-gradient(120deg,var(--a),var(--b),var(--c));background-size:200%;-webkit-background-clip:text;background-clip:text;color:transparent;animation:sh 6s linear infinite}
+@keyframes sh{to{background-position:200%}}
+#home{min-height:100vh;display:grid;align-items:center;grid-template-columns:1.3fr 1fr;gap:40px}
+.hi{display:inline-block;padding:6px 16px;border-radius:99px;font-size:14px;color:var(--m);margin-bottom:18px}
+h1{font-size:clamp(40px,7vw,76px);line-height:1.05;margin-bottom:14px}
+.role{font-size:clamp(18px,2.6vw,26px);color:var(--m);min-height:1.6em}
+.role b{color:var(--t)}.cur{animation:bl 1s steps(1) infinite}@keyframes bl{50%{opacity:0}}
+.lead{max-width:520px;margin:18px 0 28px;color:var(--m)}
+.btn{display:inline-block;padding:13px 26px;border-radius:99px;text-decoration:none;font-weight:600;margin:0 10px 10px 0;transition:.3s;color:var(--t)}
+.pri{background:linear-gradient(120deg,var(--a),var(--b));color:#fff;box-shadow:0 8px 30px rgba(139,123,255,.45)}
+.btn:hover{transform:translateY(-4px) scale(1.03)}
+.avatar{aspect-ratio:1;display:grid;place-items:center;font-size:clamp(70px,12vw,130px);font-weight:800;animation:bob 6s ease-in-out infinite;position:relative}
+.avatar::before{content:"";position:absolute;inset:-2px;border-radius:24px;background:conic-gradient(from 0deg,var(--a),var(--b),var(--c),var(--a));z-index:-1;filter:blur(18px);opacity:.6;animation:sp 8s linear infinite}
+@keyframes sp{to{transform:rotate(360deg)}}@keyframes bob{50%{transform:translateY(-16px)}}
+.grid{display:grid;gap:20px;grid-template-columns:repeat(auto-fit,minmax(230px,1fr))}
+.card{padding:26px;transition:transform .2s,border-color .3s;transform-style:preserve-3d}
+.card:hover{border-color:var(--a)}
+.card h3{margin-bottom:8px}.card p{color:var(--m);font-size:15px}
+.tag{display:inline-block;font-size:12px;padding:3px 11px;border-radius:99px;background:var(--gb);margin:12px 6px 0 0;color:var(--m)}
+.stats{display:grid;grid-template-columns:repeat(3,1fr);gap:16px;margin-top:24px}
+.stats div{padding:20px;text-align:center}.stats b{display:block;font-size:34px}.stats small{color:var(--m)}
+.bar{margin-bottom:18px}.bar div:first-child{display:flex;justify-content:space-between;font-size:14px;margin-bottom:6px}
+.trk{height:9px;border-radius:9px;background:var(--gb);overflow:hidden}
+.fill{height:100%;width:0;border-radius:9px;background:linear-gradient(90deg,var(--a),var(--b),var(--c));transition:width 1.6s cubic-bezier(.2,.8,.2,1)}
+.tl{border-left:2px solid var(--gb);padding-left:26px}.tl .card{margin-bottom:20px;position:relative}
+.tl .card::before{content:"";position:absolute;left:-36px;top:30px;width:14px;height:14px;border-radius:50%;background:var(--a);box-shadow:0 0 18px var(--a)}
+form{display:grid;gap:14px;padding:28px;max-width:620px}
+input,textarea{width:100%;padding:14px 16px;border-radius:14px;border:1px solid var(--gb);background:var(--g);color:var(--t);font:inherit;outline:none;transition:.3s}
+input:focus,textarea:focus{border-color:var(--b);box-shadow:0 0 0 3px rgba(55,212,255,.2)}
+footer{text-align:center;color:var(--m);padding:50px 20px 70px;font-size:14px}
+.rv{opacity:0;transform:translateY(40px) scale(.97);transition:opacity .9s,transform .9s cubic-bezier(.2,.8,.2,1)}.rv.in{opacity:1;transform:none}
+#bar{position:fixed;top:0;left:0;height:3px;width:0;background:linear-gradient(90deg,var(--a),var(--b),var(--c));z-index:30}
+.avatar{padding:10px;overflow:hidden;max-width:420px;justify-self:center;width:100%}
+.avatar img{width:100%;height:100%;object-fit:cover;object-position:50% 20%;border-radius:18px;display:block}
+.chip{display:inline-flex;padding:9px 16px;border-radius:99px;margin:0 8px 10px 0;font-size:14px;color:var(--t);transition:.3s}.chip:hover{transform:translateY(-3px);border-color:var(--b)}
+#pj{grid-template-columns:repeat(auto-fit,minmax(min(100%,320px),1fr))}
+.grid .card{position:relative;overflow:hidden}
+.grid .card::after{content:"";position:absolute;top:0;left:-120%;width:55%;height:100%;background:linear-gradient(100deg,transparent,rgba(255,255,255,.2),transparent);transform:skewX(-20deg);transition:left .9s;pointer-events:none}
+.grid .card:hover::after{left:150%}
+.glass{animation:br 7s ease-in-out infinite alternate}@keyframes br{to{border-color:rgba(139,123,255,.45)}}
+@media (max-width:760px){#home{grid-template-columns:1fr;padding-top:100px}.avatar{max-width:220px}}
+@media (prefers-reduced-motion:reduce){*{animation:none!important;transition:none!important}.rv{opacity:1;transform:none}}
+</style>
+</head>
+<body>
+<div id="bar"></div><div class="orb o1"></div><div class="orb o2"></div><div class="orb o3"></div><div id="glow"></div>
+<nav class="glass"><a href="#home">Home</a><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#journey">Education</a><a href="#contact">Contact</a><button id="th" aria-label="Toggle theme">◐</button></nav>
+
+<section id="home">
+  <div>
+    <span class="hi glass rv">👋 Hello, I’m</span>
+    <h1 class="rv"><span class="grad" id="nm"></span></h1>
+    <div class="role rv">I build <b id="ty"></b><span class="cur">|</span></div>
+    <p class="lead rv" id="bio"></p><div id="ch" class="rv"></div>
+    <div class="rv"><a class="btn pri" href="#projects">View my work</a><a class="btn glass" href="#contact">Let’s talk</a><a class="btn glass" id="gh" target="_blank" rel="noopener">GitHub ↗</a></div>
+  </div>
+  <div class="avatar glass rv" id="av"></div>
+</section>
+
+<section id="about"><h2 class="rv">About <span>me</span></h2>
+  <div class="glass card rv"><p id="ab" style="font-size:17px"></p></div>
+  <div class="stats rv" id="st"></div>
+</section>
+
+<section id="skills"><h2 class="rv">My <span>skills</span></h2><div class="grid" id="sk"></div></section>
+
+<section id="projects"><h2 class="rv">Featured <span>projects</span></h2><div class="grid" id="pj"></div></section>
+
+<section id="journey"><h2 class="rv">Education &amp; <span>roles</span></h2><div class="tl" id="jr"></div></section>
+
+<section id="contact"><h2 class="rv">Get in <span>touch</span></h2>
+  <form class="glass rv" id="fm"><input id="fn" placeholder="Your name" required><input id="fe" type="email" placeholder="Your email" required><textarea id="fmsg" rows="5" placeholder="Your message" required></textarea><button class="btn pri" style="border:0;cursor:pointer;font-size:16px">Send message ✉️</button></form>
+  <p class="rv" style="margin-top:22px;color:var(--m)" id="ln"></p>
+</section>
+<footer id="ft"></footer>
+
+<script>
+// ===== EDIT YOUR DETAILS HERE =====
+const D={
+ name:"Sahil Patil", email:"your.email@example.com",
+ linkedin:"https://www.linkedin.com/in/sahil-patil-6a1807386/", github:"https://github.com/sahillatipa070",
+ roles:["intelligent AI solutions","data-driven web platforms","smart-city and sustainability tech","engaging tech content"],
+ bio:"AI & Data Science student at MET BKC Institute of Engineering, Nashik, building real-world projects in AI, computer vision and web development.",
+ chips:["🎓 AI &amp; DS Student · MET BKC, Nashik","📸 Media Team · GDG on Campus MET BKC","✍️ Content Head · AISA"],
+ about:"I’m an Artificial Intelligence and Data Science student at MET BKC Institute of Engineering, Nashik, with a passion for turning data and AI into practical solutions. From ocean data visualization to AI-driven traffic control and food-waste reduction, my projects focus on sustainability and smarter systems. Beyond code, I lead content for the Artificial Intelligence Student Association (AISA) and support the media team of GDG on Campus MET BKC, sharing technology with the campus community.",
+ stats:[["4+","Featured projects"],["2","Leadership roles"],["AI&DS","Engineering focus"]],
+ skills:[["AI &amp; Machine Learning",["Python","Machine Learning","Computer Vision","YOLO","OpenCV","Reinforcement Learning"]],
+  ["Web Development",["React","JavaScript","HTML","CSS","Dashboards","3D Visualization"]],
+  ["Tools &amp; Platforms",["Git","GitHub","CARLA Simulator","Data Analytics"]],
+  ["Community &amp; Content",["Content Strategy","Media &amp; Design","Event Promotion","Public Speaking"]]],
+ projects:[
+  ["OceanVista Pro","An advanced web-based ocean intelligence and scientific visualization platform that helps researchers, scientists, students and ocean-monitoring organizations explore oceanographic data through interactive 3D visualization.",["3D Visualization","Ocean Data","Web Platform"]],
+  ["Smart Traffic Management","An AI traffic platform integrating CARLA 3D simulation, machine learning and computer vision. It detects and counts vehicles with YOLO and OpenCV, adjusts signal timings using reinforcement learning, prioritizes emergency vehicles, detects accidents and shows real-time analytics on a React dashboard.",["CARLA","YOLO","OpenCV","Reinforcement Learning","React"]],
+  ["Eco-Mess","A technology-driven mess management platform that reduces food wastage in colleges and hostels using digital meal booking, attendance tracking, food quantity prediction, inventory management and waste monitoring, with analytics and sustainability reports for a zero-food-waste campus.",["Prediction","Analytics","Sustainability","Web Dashboard"]],
+  ["Smart Farmer","A smart agriculture project that helps farmers make better, data-driven decisions to improve crop productivity and farm management.",["Agri-Tech","AI","Web"]]],
+ journey:[
+  ["B.Tech in AI &amp; Data Science","MET BKC Institute of Engineering, Nashik","Studying Artificial Intelligence and Data Science while building projects across AI, computer vision and web."],
+  ["Content Head","AISA — Artificial Intelligence Student Association","Leading content creation and communication to spread AI awareness among students."],
+  ["Media Team Member","GDG on Campus, MET BKC","Capturing and promoting Google Developer Group events, workshops and tech talks."]]
+};
+// ===================================
+const $=s=>document.querySelector(s),E=(t,c,h)=>{const e=document.createElement(t);e.className=c||"";e.innerHTML=h||"";return e};
+$("#nm").textContent=D.name;$("#bio").textContent=D.bio;$("#ab").textContent=D.about;$("#av").innerHTML=`<img alt="Sahil Patil" src="photo.jpg">`;$("#gh").href=D.github;$("#ch").innerHTML=D.chips.map(c=>`<span class="chip glass">${c}</span>`).join("");
+$("#st").innerHTML=D.stats.map(s=>`<div class="glass"><b class="grad">${s[0]}</b><small>${s[1]}</small></div>`).join("");
+D.skills.forEach(g=>$("#sk").append(E("div","glass card rv tilt",`<h3>${g[0]}</h3>${g[1].map(t=>`<span class="tag">${t}</span>`).join("")}`)));
+D.projects.forEach(p=>$("#pj").append(E("div","glass card rv tilt",`<h3>${p[0]}</h3><p>${p[1]}</p>${p[2].map(t=>`<span class="tag">${t}</span>`).join("")}`)));
+D.journey.forEach(j=>$("#jr").append(E("div","glass card rv",`<h3>${j[0]}</h3><small style="color:var(--b);display:block;margin-bottom:6px">${j[1]}</small><p>${j[2]}</p>`)));
+$("#ln").innerHTML=`Or find me on <a href="${D.linkedin}" target="_blank" rel="noopener" style="color:var(--b)">LinkedIn</a> · <a href="${D.github}" target="_blank" rel="noopener" style="color:var(--b)">GitHub</a>`;
+$("#ft").textContent=`© ${new Date().getFullYear()} ${D.name}. Crafted with code and glass.`;
+// typing effect
+let ri=0,ci=0,del=false;(function type(){const w=D.roles[ri];ci+=del?-1:1;$("#ty").textContent=w.slice(0,ci);let d=del?35:70;
+ if(!del&&ci===w.length){del=true;d=1400}else if(del&&ci===0){del=false;ri=(ri+1)%D.roles.length;d=300}setTimeout(type,d)})();
+// reveal + skill bars
+const io=new IntersectionObserver(es=>es.forEach(e=>{if(e.isIntersecting){e.target.classList.add("in");e.target.querySelectorAll?.(".fill").forEach(f=>f.style.width=f.dataset.w+"%");io.unobserve(e.target)}}),{threshold:.15});
+document.querySelectorAll(".rv").forEach((e,i)=>{e.style.transitionDelay=(i%4)*90+"ms";io.observe(e)});
+// scroll progress, cursor glow, active nav
+const links=[...document.querySelectorAll("nav a")];
+addEventListener("scroll",()=>{const h=document.documentElement;$("#bar").style.width=(h.scrollTop/(h.scrollHeight-h.clientHeight)*100)+"%";
+ let cur="home";document.querySelectorAll("section").forEach(s=>{if(s.getBoundingClientRect().top<200)cur=s.id});links.forEach(a=>a.classList.toggle("on",a.hash==="#"+cur))},{passive:true});
+addEventListener("pointermove",e=>{$("#glow").style.transform=`translate(${e.clientX}px,${e.clientY}px)`});
+// 3D tilt
+document.querySelectorAll(".tilt").forEach(c=>{c.addEventListener("pointermove",e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(700px) rotateY(${x*14}deg) rotateX(${-y*14}deg) translateY(-6px)`});c.addEventListener("pointerleave",()=>c.style.transform="")});
+// theme toggle
+$("#th").onclick=()=>{const r=document.documentElement,dark=getComputedStyle(r).getPropertyValue("--bg").trim()==="#07061a";r.dataset.theme=dark?"light":"dark"};
+// contact -> mail client
+$("#fm").onsubmit=e=>{e.preventDefault();location.href=`mailto:${D.email}?subject=${encodeURIComponent("Portfolio message from "+$("#fn").value)}&body=${encodeURIComponent($("#fmsg").value+"\n\n"+$("#fe").value)}`};
+</script>
+</body>
+</html>
