@@ -1,4 +1,4 @@
-<!DOCTYPE html>
+﻿<!DOCTYPE html>
 <html lang="en">
 <head>
 <meta charset="utf-8">
@@ -6,10 +6,10 @@
 <title>Sahil Patil — AI &amp; DS Student | Content Head, AISA</title>
 <meta name="claude:search" content="Personal portfolio of Sahil Patil, an AI and Data Science student at MET BKC Institute of Engineering, Nashik. Animated glassmorphism page with photo, projects like OceanVista Pro, Smart Traffic Management and Eco-Mess, plus GDG on Campus and AISA roles.">
 <style>
-:root{--bg:#07061a;--t:#eef0ff;--m:#a9aed4;--g:rgba(255,255,255,.07);--gb:rgba(255,255,255,.16);--a:#8b7bff;--b:#37d4ff;--c:#ff6bd6;--o:.55;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+:root{--bg:#000000;--t:#eef0ff;--m:#a9aed4;--g:rgba(255,255,255,.07);--gb:rgba(255,255,255,.16);--a:#8b7bff;--b:#37d4ff;--c:#ff6bd6;--o:.55;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
 @media (prefers-color-scheme:light){:root:not([data-theme="dark"]){--bg:#eef0ff;--t:#16173a;--m:#55598a;--g:rgba(255,255,255,.55);--gb:rgba(255,255,255,.9);--o:.35}}
 :root[data-theme="light"]{--bg:#eef0ff;--t:#16173a;--m:#55598a;--g:rgba(255,255,255,.55);--gb:rgba(255,255,255,.9);--o:.35}
-:root[data-theme="dark"]{--bg:#07061a;--t:#eef0ff;--m:#a9aed4;--g:rgba(255,255,255,.07);--gb:rgba(255,255,255,.16);--o:.55}
+:root[data-theme="dark"]{--bg:#000000;--t:#eef0ff;--m:#a9aed4;--g:rgba(255,255,255,.07);--gb:rgba(255,255,255,.16);--o:.55}
 *{box-sizing:border-box;margin:0}
 html{scroll-behavior:smooth;scroll-padding-top:90px}
 body{background:var(--bg);color:var(--t);font:16px/1.65 "Segoe UI",system-ui,-apple-system,Roboto,sans-serif;overflow-x:hidden}
@@ -148,9 +148,10 @@ addEventListener("pointermove",e=>{$("#glow").style.transform=`translate(${e.cli
 // 3D tilt
 document.querySelectorAll(".tilt").forEach(c=>{c.addEventListener("pointermove",e=>{const r=c.getBoundingClientRect(),x=(e.clientX-r.left)/r.width-.5,y=(e.clientY-r.top)/r.height-.5;c.style.transform=`perspective(700px) rotateY(${x*14}deg) rotateX(${-y*14}deg) translateY(-6px)`});c.addEventListener("pointerleave",()=>c.style.transform="")});
 // theme toggle
-$("#th").onclick=()=>{const r=document.documentElement,dark=getComputedStyle(r).getPropertyValue("--bg").trim()==="#07061a";r.dataset.theme=dark?"light":"dark"};
+$("#th").onclick=()=>{const r=document.documentElement,dark=getComputedStyle(r).getPropertyValue("--bg").trim()==="#000000";r.dataset.theme=dark?"light":"dark"};
 // contact -> mail client
 $("#fm").onsubmit=e=>{e.preventDefault();location.href=`mailto:${D.email}?subject=${encodeURIComponent("Portfolio message from "+$("#fn").value)}&body=${encodeURIComponent($("#fmsg").value+"\n\n"+$("#fe").value)}`};
 </script>
 </body>
 </html>
+
